@@ -25,6 +25,25 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Camera PDF scanner',
+      home: HomeScreen(cameras: cameras),
     );
+  }
+}
+
+class HomeScreen extends StatefulWidget {
+  final List<CameraDescription> cameras;
+
+  const HomeScreen({super.key, required this.cameras});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  final List<ScannedImage> scannedImages = [];
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold();
+      
   }
 }
